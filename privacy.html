@@ -41,6 +41,17 @@ b { color: var(--ink) }
 .updated { color: var(--ink-mute); margin-top: 14px }
 footer { border-top: 1px solid var(--line); padding-block: 28px 44px; color: var(--ink-mute); font-size: 14px }
 footer p { color: var(--ink-mute); margin: 4px 0 0 }
+footer .policies { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 14px }
+footer .policies a { color: var(--ink); font-weight: 600; text-decoration: none }
+footer .policies a:hover { color: var(--violet); text-decoration: underline }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 16px }
+th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { color: var(--ink); font-weight: 700 }
+td { color: var(--ink-soft) }
+td b { color: var(--ink) }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap }
+.card { margin-top: 16px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px }
+.card p:first-child { margin-top: 0 }
 </style>
 </head>
 <body>
@@ -96,8 +107,16 @@ footer p { color: var(--ink-mute); margin: 4px 0 0 }
 </main>
 <footer>
   <div class="wrap">
+    <nav class="policies" aria-label="Policies">
+      <a href="pricing.html">Pricing</a>
+      <a href="terms.html">Terms and conditions</a>
+      <a href="refunds.html">Cancellation and refunds</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="contact.html">Contact us</a>
+    </nav>
     <p>&copy; 2026 <b>KAITS</b>. All rights reserved.</p>
     <p>KAITS is an MSME registered in India, Udyam Registration No. UDYAM-UP-28-0250243.</p>
+    <p>Registered office: I-21, Maic Club, 2nd Street, Block I, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh 201310</p>
   </div>
 </footer>
 </body>
